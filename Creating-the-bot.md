@@ -32,3 +32,21 @@
 * Click the "Oauth2" tab under Settings
 
 ![Oauth tab](https://i.imgur.com/sg6o724.png)
+
+* Click the "URL Generator" subcategory under the Oauth2 tab
+
+![URL generator](https://i.imgur.com/Rn5sLNN.png)
+
+* Under "Scopes", check "bot" 
+* Under "Bot Permissions", check "Send Messages", "Manage Messages", and "Read Message History" 
+
+![Permissions](https://i.imgur.com/D0FsYf7.png)
+
+* At the bottom, copy the url under "Generated URL" and paste it into your browser
+
+![Copy URL](https://i.imgur.com/RtXuz7z.png)
+
+* Select a server and press "Continue" and then "Authorize".
+
+![Invite to server](https://i.imgur.com/P0C7MDw.png)
+![Authorize](https://i.imgur.com/050koXS.png)
