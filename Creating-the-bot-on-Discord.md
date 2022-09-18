@@ -29,6 +29,10 @@
 
 ![Paste](https://i.imgur.com/zaFY2CJ.png)
 
+* Enable "Message Content Intent" so it can read messages
+
+![Enable Message Intent](https://i.imgur.com/eNvXiTy.png)
+
 * Click the "Oauth2" tab under Settings
 
 ![Oauth tab](https://i.imgur.com/sg6o724.png)
