@@ -10,6 +10,7 @@ Instantly deploy on a server using Docker: https://hub.docker.com/r/ethorbit/dis
 > docker run -dit -e BOT_TOKEN="Your bot token" -e STICKY_COOLDOWN="20000" --name sticky-bot ethorbit/discord_sticky-message-bot:linux
 </details>
 
+
 <details>
    <summary>Manually</summary>
    
