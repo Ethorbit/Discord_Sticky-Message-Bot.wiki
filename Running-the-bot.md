@@ -24,7 +24,7 @@ Instantly deploy on a server using Docker: https://hub.docker.com/r/ethorbit/dis
    * Run command to start bot:
       > node ./Discord_Sticky-Message-Bot/src/bot.js
 
-   Wait a little and the bot should come online.
+      Wait a little and the bot should come online.
    
-   If this is on a server, you just need to configure it so that the command runs when the system starts up.
+      If this is on a server, you just need to configure it so that the command runs when the system starts up.
 </details>
