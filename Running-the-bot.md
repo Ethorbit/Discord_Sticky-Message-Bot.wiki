@@ -16,7 +16,10 @@ Instantly deploy on a server using Docker: https://hub.docker.com/r/ethorbit/dis
    * Install [node.js](https://nodejs.org/en/download/) and [git](https://git-scm.com/downloads)
    * Run command: 
       > git clone "https://github.com/Ethorbit/Discord_Sticky-Message-Bot.git"
-   * Create a file called `.env` inside ./Discord_Sticky-Message-Bot/src/ and add this to it:
+   * Go into the directory Discord_Sticky-Message-Bot/
+   * Install the packages by running this command:
+      > npm install
+   * Create a file called `.env` inside ./src/ (where bot.js is), and add this to it:
      ```
      BOT_TOKEN="Your bot's token here"
      STICKY_COOLDOWN=20000
@@ -26,5 +29,5 @@ Instantly deploy on a server using Docker: https://hub.docker.com/r/ethorbit/dis
 
       Wait a little and the bot should come online.
    
-      If this is on a server, you just need to configure it so that the command runs when the system starts up.
+      If this is on a server, you need to configure it so that this command runs when the system starts up.
 </details>
