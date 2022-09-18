@@ -1,4 +1,4 @@
-Now that you've [created the bot application on Discord](https://github.com/Ethorbit/Discord_Sticky-Message-Bot/wiki/Adding-the-bot), you need to run the bot.
+Now that you've [created the bot application on Discord](https://github.com/Ethorbit/Discord_Sticky-Message-Bot/wiki/Creating-the-bot-on-Discord), you need to run the bot.
 
 <details>
    <summary>Docker Container</summary>
