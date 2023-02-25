@@ -7,6 +7,12 @@ Now that you've [created the bot application on Discord](https://github.com/Etho
 [![build](https://github.com/Ethorbit/Discord_Sticky-Message-Bot/actions/workflows/docker-image.yml/badge.svg)](https://github.com/Ethorbit/Discord_Sticky-Message-Bot/actions/workflows/docker-image.yml)
 
 Instantly deploy on a server using Docker: https://hub.docker.com/r/ethorbit/discord_sticky-message-bot
+> mkdir ./sticky-bot
+
+> chown 6969 ./sticky-bot
+
+*6969 is the default UID the bot will run as, you can change it by rebuilding the image and passing --build-arg PUID=#*
+
 > docker run -dit -e BOT_TOKEN="Your bot token" -e STICKY_COOLDOWN="20000" -v "$PWD/sticky-bot/:/botdb" --name sticky-bot ethorbit/discord_sticky-message-bot:latest
 </details>
 
