@@ -3,7 +3,7 @@ Now that you've [created the bot application on Discord](https://github.com/Etho
 <details>
    <summary>Docker Container</summary>
 
-## ![DockerHub](https://i.imgur.com/tItmtNW.png) Docker
+## ![DockerHub](https://archive.org/download/docker-icon/docker-icon.png) Docker
 [![build](https://github.com/Ethorbit/Discord_Sticky-Message-Bot/actions/workflows/docker-image.yml/badge.svg)](https://github.com/Ethorbit/Discord_Sticky-Message-Bot/actions/workflows/docker-image.yml)
 
 Instantly deploy on a server using Docker: https://hub.docker.com/r/ethorbit/discord_sticky-message-bot
